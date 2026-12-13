@@ -1,0 +1,11 @@
+{
+  "name": "GPGBox",
+  "slug": "gpgbox",
+  "identifier": "club.lemos.gpgbox",
+  "version": "1.0.0",
+  "main": "./cmd/mygo",
+  "out": "build",
+  "windows": {
+    "displayName": "GPGBox"
+  }
+}

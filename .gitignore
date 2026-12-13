@@ -1,0 +1,19 @@
+# 密钥与加解密产物，避免误提交
+*.asc
+*.key
+*.gpg
+*.pgp
+password.txt
+
+# 临时文件
+*.tmp
+.DS_Store
+/build/
+/.mygo/
+
+# 开发工具
+.idea/
+.vscode/
+
+# 本地构建的 mygo 可执行文件
+/mygo
